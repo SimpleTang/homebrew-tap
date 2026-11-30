@@ -1,8 +1,8 @@
 class Aibox < Formula
   desc "Run Claude Code and Codex CLI in Apple container sandboxes on macOS"
   homepage "https://github.com/SimpleTang/ai-sandbox"
-  url "https://github.com/SimpleTang/ai-sandbox/archive/refs/tags/v0.4.3.tar.gz"
-  sha256 "3e84b17c4050d247ce1d9fbebdc41ef60e9c0cccbaa59aa4571fe966c8bda46e"
+  url "https://github.com/SimpleTang/ai-sandbox/archive/refs/tags/v0.4.4.tar.gz"
+  sha256 "3f60078b8c5a339ff674af62944f4729d711fdba599f24ea9c1c44b453793a8b"
   license "MIT"
 
   # Apple container is not declared as a dependency on purpose: `aibox setup` installs the
